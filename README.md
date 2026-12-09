@@ -24,4 +24,5 @@ More about me and my work at **[jorgecostamacia.github.io](https://jorgecostamac
 Tooling:
 
 - [gitflow-vscode](https://github.com/JorgeCostaMacia/gitflow-vscode) — GitFlow for VS Code on pure git
-- [skills](https://github.com/JorgeCostaMacia/skills) — agent skills for AI coding agents: DDD, clean architecture, testing, .NET
+- [agent-harness](https://github.com/JorgeCostaMacia/agent-harness) — a Claude Code plugin marketplace for how agents work: git, pull requests, releases, plans, guards
+- [code-harness](https://github.com/JorgeCostaMacia/code-harness) — a Claude Code plugin marketplace for how agents write code: .NET, Node and messaging
